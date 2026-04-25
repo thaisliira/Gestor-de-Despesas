@@ -1,49 +1,49 @@
-# 💸 Gestor de Despesas Pessoais
+# 💸 Personal Expense Manager
 
-![Status do Projeto](https://img.shields.io/badge/Status-Concluído-success)
+![Project Status](https://img.shields.io/badge/Status-Completed-success)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
-> Aplicação web interativa para controlo de finanças pessoais, desenvolvida no âmbito do curso de **Software Development** do **CESAE Digital**.
+> Interactive web application for tracking personal finances, developed as part of the **Software Development** course at **CESAE Digital**.
 
 ---
 
-## 📋 Sobre o Projeto
+## 📋 About the Project
 
-Este projeto tem como objetivo criar uma ferramenta simples e intuitiva para registo e gestão de despesas diárias. Foca-se na manipulação dinâmica do DOM, uso de APIs externas e persistência de dados durante a sessão.
+This project aims to create a simple and intuitive tool for recording and managing daily expenses. It focuses on dynamic DOM manipulation, the use of external APIs, and data persistence during the session.
 
-A aplicação permite ao utilizador ter uma visão clara dos seus gastos, filtrar por categorias e manter o controlo do orçamento, tudo numa interface moderna com suporte a temas (claro/escuro).
+The application allows the user to have a clear view of their expenses, filter by categories, and keep track of their budget, all within a modern interface with theme support (light/dark).
 
-## ✨ Funcionalidades Principais
+## ✨ Main Features
 
-* ✅ **Registo de Despesas:** Adicionar itens com descrição, valor e categoria.
-* ✏️ **Edição e Remoção:** Alterar ou apagar despesas diretamente na lista.
-* 🔍 **Filtro Inteligente:** Visualizar despesas por categoria (Alimentação, Transporte..).
-* 💰 **Cálculo Automático:** O total é atualizado em tempo real conforme adicionas, removes ou filtras.
-* 🌗 **Dark Mode:** Alternância entre tema claro e escuro com persistência visual.
-* 🕒 **Data e Hora:** Exibição em tempo real no cabeçalho.
-* 💡 **API de Inspiração:** Integração com API externa para exibir frases motivacionais sobre finanças/sucesso.
+* ✅ **Expense Registration:** Add items with a description, amount, and category.
+* ✏️ **Edit and Remove:** Edit or delete expenses directly from the list.
+* 🔍 **Smart Filtering:** View expenses by category (Food, Transport, etc.).
+* 💰 **Automatic Calculation:** The total is updated in real-time as you add, remove, or filter.
+* 🌗 **Dark Mode:** Toggle between light and dark themes with visual persistence.
+* 🕒 **Date and Time:** Real-time display in the header.
+* 💡 **Inspiration API:** Integration with an external API to display motivational quotes about finances/success.
 
-## 🛠️ Tecnologias Utilizadas
+## 🛠️ Technologies Used
 
-* **HTML5:** Estrutura semântica.
-* **CSS3:** Variáveis CSS (:root), Flexbox, Grid Layout e Media Queries para responsividade.
-* **JavaScript:** Lógica de programação, manipulação de Arrays e Eventos.
-* **Fetch API:** Consumo de dados externos (JSON).
-* **DOM Manipulation:** Criação e renderização dinâmica de elementos HTML.
+* **HTML5:** Semantic structure.
+* **CSS3:** CSS Variables (:root), Flexbox, Grid Layout, and Media Queries for responsiveness.
+* **JavaScript:** Programming logic, array manipulation, and events.
+* **Fetch API:** Consuming external data (JSON).
+* **DOM Manipulation:** Dynamic creation and rendering of HTML elements.
 
 ## 🔴 LIVE DEMO
 * https://thaisliira.github.io/Gestor-Despesas-Pessoais/
 
-## 🔮 Melhorias Futuras
-[ ] Armazenamento persistente em LocalStorage (para não perder dados ao atualizar).
+## 🔮 Future Improvements
+[ ] Persistent storage using LocalStorage (to prevent data loss on refresh).
 
-[ ] Exportação de relatórios em PDF/CSV.
+[ ] Export reports to PDF/CSV.
 
-[ ] Gráficos visuais (Chart.js) para análise de gastos por categoria.
+[ ] Visual charts (Chart.js) to analyze expenses by category.
 
-[ ] Sistema de Login para múltiplos utilizadores.
+[ ] Login system for multiple users.
 
-## 👨‍💻 Autor
-Desenvolvido por Thaís Lira
+## 👨‍💻 Author
+Developed by Thaís Lira
